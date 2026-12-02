@@ -1,0 +1,44 @@
+[
+  {
+    "global_batch": 32,
+    "gpus": 1,
+    "median_seconds": 38.906732311000006,
+    "speedup": 1.0,
+    "parallel_efficiency": 1.0
+  },
+  {
+    "global_batch": 32,
+    "gpus": 2,
+    "median_seconds": 38.80681231799997,
+    "speedup": 1.0025748054795443,
+    "parallel_efficiency": 0.5012874027397721
+  },
+  {
+    "global_batch": 32,
+    "gpus": 4,
+    "median_seconds": 41.59313848100004,
+    "speedup": 0.9354122754831978,
+    "parallel_efficiency": 0.23385306887079946
+  },
+  {
+    "global_batch": 128,
+    "gpus": 1,
+    "median_seconds": 39.07819964299995,
+    "speedup": 1.0,
+    "parallel_efficiency": 1.0
+  },
+  {
+    "global_batch": 128,
+    "gpus": 2,
+    "median_seconds": 15.028299679000042,
+    "speedup": 2.6003074517875295,
+    "parallel_efficiency": 1.3001537258937648
+  },
+  {
+    "global_batch": 128,
+    "gpus": 4,
+    "median_seconds": 8.59008947999996,
+    "speedup": 4.549219159356199,
+    "parallel_efficiency": 1.1373047898390498
+  }
+]

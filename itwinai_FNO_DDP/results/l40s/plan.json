@@ -1,0 +1,18 @@
+{
+  "allocation": "L40S:4",
+  "allocation_timeout_seconds": null,
+  "active_gpus": [
+    1,
+    2,
+    4
+  ],
+  "global_batches": [
+    32,
+    128
+  ],
+  "measured_steps": "1-GPU pilot per batch",
+  "warmup_steps": 20,
+  "repetitions": 3,
+  "revision": "fc5b2a53e2f6a03b611ea0abf0a0176ee6b8042f",
+  "dataset_manifest_sha256": "39d0a3b7cb46e9390bc64fae8d0810ab56be5f5b8de21412d6b2a1ebef09ce7e"
+}

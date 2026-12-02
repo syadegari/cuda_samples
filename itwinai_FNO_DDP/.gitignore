@@ -1,0 +1,13 @@
+# Local environments, generated data, checkpoints and run logs.
+/.upstream/
+/.venv/
+/artifacts/
+.ruff_cache/
+__pycache__/
+*.pyc
+
+# Private application materials, if restored locally.
+*.pdf
+/tex-files/
+/CV.*
+/CoverLetter.*
